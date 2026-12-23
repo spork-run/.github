@@ -4,7 +4,7 @@ One REST API, CLI, and hosted OAuth 2.1 MCP server for 8 everyday web, browser, 
 
 - **Website & Docs:** [spork.run](https://spork.run) · [API Reference](https://spork.run/docs) · [OpenAPI 3.1](https://api.spork.run/openapi.json) · [`llms.txt`](https://spork.run/llms.txt)
 - **Hosted Remote MCP:** `https://mcp.spork.run/mcp` (OAuth 2.1 + spend caps) · `https://mcp.spork.run/try` (keyless sandbox, 10 free calls/week)
-- **Free Online Tools:** [HTML to PDF](https://spork.run/convert/html-to-pdf) · [Image Converters & Background Removal](https://spork.run/convert)
+- **Free Online Tools:** [HTML to PDF](https://spork.run/convert/html-to-pdf) · [URL to Markdown](https://spork.run/convert/url-to-markdown) · [Website Screenshot](https://spork.run/convert/website-screenshot) · [Image Converters & Background Removal](https://spork.run/convert)
 
 ## 8 Tools, One Credit Wallet
 
