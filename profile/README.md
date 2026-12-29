@@ -47,4 +47,4 @@ All SDKs are zero-dependency (or minimal stdlib-first) and stay in sync with [`o
 - **AI Agents & IDEs:**
   - [Spork Plugin & Skills Bundle](https://github.com/spork-run/spork-plugin) (`npx skills add spork-run/spork-plugin`) · [Claude Connectors](https://claude.ai/directory/spork) · [Perplexity Computer](https://www.perplexity.ai/plugins/connectors/spork) · [Hermes Marketplace](https://hermesagent.com/marketplace/spork)
   - [VS Code Extension (`Spork.spork-mcp`)](https://marketplace.visualstudio.com/items?itemName=Spork.spork-mcp) ([source](https://github.com/spork-run/vscode-spork)) · [Zed Extension (`zed-spork`)](https://github.com/spork-run/zed-spork)
-- **Workflow Automation:** [n8n (`n8n-nodes-spork`)](https://github.com/spork-run/n8n-nodes-spork) · [Zapier (`zapier-spork`)](https://github.com/spork-run/zapier-spork)
+- **Workflow Automation:** [n8n Verified Community Node (`n8n-nodes-spork`)](https://www.npmjs.com/package/n8n-nodes-spork) ([source](https://github.com/spork-run/n8n-nodes-spork)) · [Zapier (`zapier-spork`)](https://github.com/spork-run/zapier-spork)
